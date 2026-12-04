@@ -13,7 +13,7 @@
 
 <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-skills4.svg" width="100%" alt="Skills"/>
 
-<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-chart.svg" width="100%" alt="Skill chart"/>
+<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-chart2.svg" width="100%" alt="Skill chart"/>
 
 <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-projects3.svg" width="100%" alt="Projects"/>
 
