@@ -1,11 +1,11 @@
-<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-hero4.svg" width="100%" alt="Hi, I'm Pakialakshmi"/>
+<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-hero5.svg" width="100%" alt="Hi, I'm Pakialakshmi"/>
 
-<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-typing.svg" width="100%" alt="UI/UX Designer · Frontend Developer · Creative Coder"/>
+<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-typing2.svg" width="100%" alt="UI/UX Designer · Frontend Developer · Data Entry"/>
 
 
 <div align="center">
   <img
-    src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-about.svg?v=2"
+    src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-about2.svg"
     width="100%"
     alt="About - Pakialakshmi"
   />
@@ -54,7 +54,7 @@
 </div>
 
 <a href="https://github.com/pakialakshmi">
-  <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-connect4.svg" width="100%" alt="Connect"/>
+  <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-connect5.svg" width="100%" alt="Connect"/>
 </a>
 
 <div align="center">
