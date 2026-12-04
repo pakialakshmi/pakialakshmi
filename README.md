@@ -13,25 +13,46 @@
 
 <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-skills4.svg" width="100%" alt="Skills"/>
 
+<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-chart.svg" width="100%" alt="Skill chart"/>
+
 <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-projects3.svg" width="100%" alt="Projects"/>
 
 <div align="center">
 
-<a href="https://pakialakshmi.github.io/diet-plan/">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-HealthyBites-db2777?style=for-the-badge&labelColor=1a0a14" alt="HealthyBites live demo"/>
-</a>
-<a href="https://pakialakshmi.github.io/dress-web/">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-Dress_Web-db2777?style=for-the-badge&labelColor=1a0a14" alt="Dress_Web live demo"/>
-</a>
-<a href="https://pakialakshmi.github.io/thec/">
-  <img src="https://img.shields.io/badge/LIVE_DEMO-Tech_Symposium-db2777?style=for-the-badge&labelColor=1a0a14" alt="Tech_Symposium live demo"/>
-</a>
+| Project | Link |
+|---|---|
+| HealthyBites (Diet Plan) | [Live Demo →](https://pakialakshmi.github.io/diet-plan/) |
+| Dress Web | [Live Demo →](https://pakialakshmi.github.io/dress-web/) |
+| Tech Symposium (THEC) | [Live Demo →](https://pakialakshmi.github.io/thec/) |
 
 </div>
 
 <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-intern.svg" width="100%" alt="Internships"/>
 
+<div align="center">
+
+| Internship | Link |
+|---|---|
+| Cloud Computing Intern | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/cloud-computing-intern.jpg) |
+| Web Development Intern | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/web-development-intern.jpg) |
+
+</div>
+
 <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-certs.svg" width="100%" alt="Certificates"/>
+
+<div align="center">
+
+| Certificate | Link |
+|---|---|
+| Oracle AI Foundations Associate | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/oracle-ai-foundations.jpg) |
+| SB-ServiceNow Gold (90%) | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/servicenow-gold.jpg) |
+| Data Analytics with Apex | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/data-analytics-apex.jpg) |
+| Oracle APEX | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/oracle-apex.jpg) |
+| English Communication | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/english-communication.jpg) |
+| HP LIFE Certificate 1 | [View Certificate →](https://www.life-global.org/certificate/77083e01-67c9-4bb7-92c1-6dc03b8745b2) |
+| HP LIFE Certificate 2 | [View Certificate →](https://www.life-global.org/certificate/5d23a8d3-f3b0-43fa-b597-43236d88c2ee) |
+
+</div>
 
 <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-education.svg" width="100%" alt="Education"/>
 
