@@ -11,9 +11,9 @@
   />
 </div>
 
-<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-skills3.svg" width="100%" alt="Skills"/>
+<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-skills4.svg" width="100%" alt="Skills"/>
 
-<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-projects2.svg" width="100%" alt="Projects"/>
+<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-projects3.svg" width="100%" alt="Projects"/>
 
 <div align="center">
 
@@ -29,11 +29,11 @@
 
 </div>
 
-<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-showcase.svg" width="100%" alt="Design case studies"/>
+<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-intern.svg" width="100%" alt="Internships"/>
 
-<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-learning.svg" width="100%" alt="Currently learning"/>
+<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-certs.svg" width="100%" alt="Certificates"/>
 
-<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-journey2.svg" width="100%" alt="Education and achievements"/>
+<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-education.svg" width="100%" alt="Education"/>
 
 <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-quote.svg" width="100%" alt="Small steps, big dreams"/>
 
