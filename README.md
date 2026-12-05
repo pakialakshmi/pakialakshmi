@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-hero5.svg" width="100%" alt="Hi, I'm Pakialakshmi"/>
+<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-hero10.svg" width="100%" alt="Hi, I'm Pakialakshmi"/>
 
 <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-typing2.svg" width="100%" alt="UI/UX Designer · Frontend Developer · Data Entry"/>
 
