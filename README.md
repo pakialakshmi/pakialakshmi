@@ -1,17 +1,7 @@
-<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-hero10.svg" width="100%" alt="Hi, I'm Pakialakshmi"/>
+<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-hero11.svg" width="100%" alt="Hi, I'm Pakialakshmi"/>
 
 <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-typing2.svg" width="100%" alt="UI/UX Designer · Frontend Developer · Data Entry"/>
 
-
-<div align="center">
-  <img
-    src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-about2.svg"
-    width="100%"
-    alt="About - Pakialakshmi"
-  />
-</div>
-
-<img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-skills4.svg" width="100%" alt="Skills"/>
 
 <img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/mk-chart2.svg" width="100%" alt="Skill chart"/>
 
