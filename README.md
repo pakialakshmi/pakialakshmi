@@ -31,8 +31,10 @@
 
 <div align="center">
 
-<a href="https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/cloud-computing-intern.jpg"><img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/cloud-computing-intern.jpg" width="49%" alt="Cloud Computing internship certificate"/></a>
-<a href="https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/web-development-intern.jpg"><img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/web-development-intern.jpg" width="49%" alt="Web Development internship certificate"/></a>
+| Internship | Link |
+|---|---|
+| Cloud Computing Intern | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/cloud-computing-intern.jpg) |
+| Web Development Intern | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/web-development-intern.jpg) |
 
 </div>
 
@@ -40,17 +42,15 @@
 
 <div align="center">
 
-<a href="https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/oracle-ai-foundations.jpg"><img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/oracle-ai-foundations.jpg" width="49%" alt="Oracle AI Foundations certificate"/></a>
-<a href="https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/servicenow-gold.jpg"><img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/servicenow-gold.jpg" width="49%" alt="ServiceNow Gold certificate"/></a>
-<a href="https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/data-analytics-apex.jpg"><img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/data-analytics-apex.jpg" width="49%" alt="Data Analytics with Apex certificate"/></a>
-<a href="https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/oracle-apex.jpg"><img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/oracle-apex.jpg" width="49%" alt="Oracle APEX certificate"/></a>
-<a href="https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/english-communication.jpg"><img src="https://raw.githubusercontent.com/pakialakshmi/pakialakshmi/main/pakialakshmi-complete/english-communication.jpg" width="49%" alt="English Communication certificate"/></a>
-
-</div>
-
-<div align="center">
-
-[HP LIFE Certificate 1 →](https://www.life-global.org/certificate/77083e01-67c9-4bb7-92c1-6dc03b8745b2) · [HP LIFE Certificate 2 →](https://www.life-global.org/certificate/5d23a8d3-f3b0-43fa-b597-43236d88c2ee)
+| Certificate | Link |
+|---|---|
+| Oracle AI Foundations Associate | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/oracle-ai-foundations.jpg) |
+| SB-ServiceNow Gold (90%) | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/servicenow-gold.jpg) |
+| Data Analytics with Apex | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/data-analytics-apex.jpg) |
+| Oracle APEX | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/oracle-apex.jpg) |
+| English Communication | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/english-communication.jpg) |
+| HP LIFE Certificate 1 | [View Certificate →](https://www.life-global.org/certificate/77083e01-67c9-4bb7-92c1-6dc03b8745b2) |
+| HP LIFE Certificate 2 | [View Certificate →](https://www.life-global.org/certificate/5d23a8d3-f3b0-43fa-b597-43236d88c2ee) |
 
 </div>
 
