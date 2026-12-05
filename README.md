@@ -33,8 +33,8 @@
 
 | Internship | Link |
 |---|---|
-| Cloud Computing Intern | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/cloud-computing-intern.jpg) |
-| Web Development Intern | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/web-development-intern.jpg) |
+| Cloud Computing Intern | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/cloud-computing-intern.jpg) |
+| Web Development Intern | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/web-development-intern.jpg) |
 
 </div>
 
@@ -44,11 +44,11 @@
 
 | Certificate | Link |
 |---|---|
-| Oracle AI Foundations Associate | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/oracle-ai-foundations.jpg) |
-| SB-ServiceNow Gold (90%) | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/servicenow-gold.jpg) |
-| Data Analytics with Apex | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/data-analytics-apex.jpg) |
-| Oracle APEX | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/oracle-apex.jpg) |
-| English Communication | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/certificates/english-communication.jpg) |
+| Oracle AI Foundations Associate | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/oracle-ai-foundations.jpg) |
+| SB-ServiceNow Gold (90%) | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/servicenow-gold.jpg) |
+| Data Analytics with Apex | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/data-analytics-apex.jpg) |
+| Oracle APEX | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/oracle-apex.jpg) |
+| English Communication | [View Certificate →](https://github.com/pakialakshmi/pakialakshmi/blob/main/pakialakshmi-complete/english-communication.jpg) |
 | HP LIFE Certificate 1 | [View Certificate →](https://www.life-global.org/certificate/77083e01-67c9-4bb7-92c1-6dc03b8745b2) |
 | HP LIFE Certificate 2 | [View Certificate →](https://www.life-global.org/certificate/5d23a8d3-f3b0-43fa-b597-43236d88c2ee) |
 
